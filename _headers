@@ -1,2 +1,2 @@
 /*
-  Content-Security-Policy: script-src 'self'
+  Content-Security-Policy: script-src https://partituramercante.netlify.app/portal.js https://partituramercante.netlify.app/catalogo/catalogo.js https://partituramercante.netlify.app/app.js
