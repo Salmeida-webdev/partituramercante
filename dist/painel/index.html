@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3ebdd" />
+    <meta name="description" content="Partitura Mercante — compras empresariais no compasso de cada empresa." />
+    <title>Partitura Mercante — compras sob medida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand-wrap">
+          <img class="brand-logo" src="/assets/logo-partitura-mercante.png" alt="Partitura Mercante" />
+          <span class="demo-flag"><i></i> Ambiente de demonstração</span>
+        </div>
+        <div class="workspace-label">OPERAÇÃO COMERCIAL</div>
+        <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal"></nav>
+        <div class="sidebar-bottom">
+          <div class="account-card">
+            <div class="avatar avatar-carmine">RM</div>
+            <div class="account-text"><strong id="account-name">Renata Martins</strong><span id="account-role">Compradora</span></div>
+            <button class="icon-button account-more" aria-label="Opções da conta">···</button>
+          </div>
+          <div class="sidebar-foot"><span class="pulse-dot"></span> Dados fictícios para demonstração</div>
+        </div>
+      </aside>
+
+      <div class="main-column">
+        <header class="topbar">
+          <button class="mobile-menu icon-button" id="mobile-menu" aria-label="Abrir navegação">☰</button>
+          <div class="breadcrumb"><span>Partitura Mercante</span><b>/</b><strong id="breadcrumb-page">Visão geral</strong></div>
+          <div class="topbar-actions">
+            <label class="role-switch"><span>Visualizar como</span><select id="role-switch" aria-label="Trocar perfil de demonstração"></select></label>
+            <button class="icon-button notification-button" aria-label="Notificações">♧<i></i></button>
+            <div class="avatar avatar-ink" id="top-avatar">RM</div>
+          </div>
+        </header>
+        <main id="main-content" tabindex="-1"></main>
+        <footer class="site-footer"><span>O comércio no compasso de cada empresa.</span><span>Desenvolvido por <b>LMX Soluções Digitais/Segundo Almeida</b></span></footer>
+      </div>
+    </div>
+    <div class="toast-region" id="toast-region" aria-live="polite"></div>
+    <div class="modal-backdrop" id="modal-backdrop" hidden><section class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"></section></div>
+  </body>
+</html>
